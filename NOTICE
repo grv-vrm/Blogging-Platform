@@ -1,0 +1,48 @@
+# Third-Party Software Notices and Information
+
+This project incorporates components from the following third-party libraries and resources:
+
+## UI Components and Libraries
+
+- **React** - MIT License
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+
+- **Express.js** - MIT License
+  Copyright (c) 2014-present StrongLoop/IBM, other Express Contributors
+
+- **MongoDB** - Server Side Public License (SSPL)
+  Copyright (c) 2018-present MongoDB, Inc.
+
+## UI Resources
+
+- **Feather Icons** - MIT License
+  Copyright (c) 2013-2017 Cole Bemis
+
+- **UI Avatars** - MIT License
+  Used for default profile pictures
+  https://ui-avatars.com/
+
+- **Google Fonts** 
+  - Nunito (Open Font License)
+  - Fira Sans (Open Font License)
+  - Roboto (Apache License 2.0)
+  - Pacifico (Open Font License)
+
+- **Loading.io** - Free Loading Animations
+  Used under free license for loading animations
+
+## Authentication
+
+- **Google Sign-In Button**
+  Used in accordance with Google Brand Guidelines
+  https://developers.google.com/identity/branding-guidelines
+
+## Development Tools
+
+- **nodemon** - MIT License
+  Copyright (c) 2010 - present, Remy Sharp
+
+- **react-spinners** - MIT License
+  Copyright (c) 2016 David Hu
+
+All other code and content in this project is licensed under the MIT License unless explicitly stated otherwise.
